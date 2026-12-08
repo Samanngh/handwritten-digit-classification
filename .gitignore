@@ -1,0 +1,10 @@
+Datasets/
+sample_images/
+__pycache__/
+*.py[cod]
+*.bak
+*.pkl
+*.pkl.gz
+*.pt
+.DS_Store
+.venv/
