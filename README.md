@@ -1,4 +1,4 @@
-# Handwritten digit classification
+# Handwritten Digit Classification and Robustness
 
 Experiments with handwritten-digit classification from MITx machine learning coursework. My coursework implementations include regularized linear regression, softmax regression with gradient descent, principal component analysis (PCA), and explicit NumPy backpropagation. The repository also includes PyTorch models for images with one or two digits.
 
