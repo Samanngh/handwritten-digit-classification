@@ -22,7 +22,7 @@ python examples/digits-occlusion/experiment.py
 
 | Path | Contents |
 | --- | --- |
-| `part1/` | Classical classifiers, dimensionality reduction, and supplied checks |
+| `part1/` | Classical classifiers and dimensionality reduction |
 | `part2-mnist/` | Single-digit model entry points and compatibility entry points for the original two-digit scripts |
 | `part2-nn/` | Forward propagation and explicit NumPy gradients |
 | `part2-twodigit/` | Two-digit model entry points and the original loader utility |
@@ -46,11 +46,10 @@ The data utility copies the required compressed inputs into `Datasets/` and skip
 ## Run the classical experiments
 
 ```bash
-python part1/test.py
 python part1/main.py
 ```
 
-`test.py` runs the supplied numerical checks. `main.py` runs the classical experiments, opens plots, and writes a parameter checkpoint to the current directory.
+`main.py` runs the classical experiments, opens plots, and writes a parameter checkpoint to the current directory.
 
 ## Run the neural network exercises
 
@@ -68,5 +67,5 @@ Omit `--limit` to use full data. Pass `--checkpoint PATH` to save the trained we
 
 ## Verification
 
-- The classical pipeline completed on the full coursework dataset, and all 11 numerical checks passed.
+- The classical pipeline completed on the full coursework dataset.
 - The NumPy backpropagation exercise ran, and the digit classifiers each completed a one-epoch train, validation and test smoke run on 2,000 images per split.
